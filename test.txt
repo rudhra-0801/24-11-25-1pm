@@ -1,2 +1,3 @@
 hello this day1 of git
 This is rudhra
+sky is blue
